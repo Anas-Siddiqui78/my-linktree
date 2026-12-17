@@ -5,7 +5,7 @@ import { FaInstagram, FaLinkedin, FaWhatsapp, FaGithub } from 'react-icons/fa'
 
 export default function Page() {
   const links = [
-    { name: 'Website', url: 'https://anas-siddiqui-website.netlify.app/' },
+    { name: 'Website', url: 'https://myportfolio-prtfolio-task1.vercel.app/' },
     { name: 'Instagram', url: 'https://instagram.com/Anassiddiqui778', icon: <FaInstagram /> },
     { name: 'WhatsApp', url: 'https://wa.me/918299734739', icon: <FaWhatsapp /> },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/in/anas-siddiqui-a36932266/', icon: <FaLinkedin /> },
